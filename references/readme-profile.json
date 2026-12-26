@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 328｜Retro Sticker Badge: keeps the photo and turns its subject into one compact retro die-cut sticker badge with a story — a strongly recognisable, slightly exaggerated silhouette built from simple geometric shapes and flat colour, outlined with a thick, slightly hand-made contour, plus a few stars, lines, dots or plant motifs. Limited spot colours such as cream, warm yellow, pink, coral orange, retro blue, plant green and deep brown-black, with screenprint texture, risograph grain, ink flaws and slight misregistration; a short name or word in a bold, hand-cut display type that may overlap or wrap around the subject, set in wide whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-328 or asks for a retro zine sticker, die-cut badge or naive collectible emblem from a photo.",
-  "short_description": "贴纸复徽：把照片主体收成一枚粗轮廓、专色印刷、文字可环绕的复古模切贴纸徽章",
+  "short_description": "粗字简画·专色丝网印刷·旅行贴纸：把照片主体收成一枚粗轮廓、专色印刷、文字可环绕的复古模切贴纸徽章",
   "zh-CN": {
-    "name": "贴纸复徽",
+    "name": "粗字简画·专色丝网印刷·旅行贴纸",
+    "old_name": "贴纸复徽",
+    "open": "糙纸上印着干涩油墨，色块和歪扭粗大字都留着斑驳漏白。三四种专色套出简笔风景，收成一枚复古旅行贴纸。",
+    "points": [
+      {
+        "title": "白边把主图拎了出来",
+        "text": "黄昏车站那张，白模切边绕着歪压拱顶的「NEXT STATION」和凸出吊灯走了一圈。这道边把主图和外面的英文小字、黄星隔开，视线直奔大字和站台，不会被边角带跑。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "蓝天改行当了蓝色印章",
+        "text": "白沙漠蘑菇岩那张，原图蓝天挪到底下，印成日文「白い砂の記憶」。天上留成纸底配橙太阳，全画只这排粗字带蓝，天空成了蓝色印章，保住沙黄配天蓝的冷暖，怪石轮廓也清清楚楚。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "全画只锁少量专色做丝网套印，背景直接借纸底，色块和字边留出斑驳漏白。换成木刻风画拉面也一样管用：红黄棕印出碗和面，汤底留纸白，再杂的元素也能收成一枚章。",
+    "trick_prompt": "主体提炼为紧凑复古徽章，全画限用少量专色套印，背景借带纤维的米白纸底，色块与粗厚手工大字共用油墨斑驳漏白的质感。",
+    "when": "逛过的老火车站、秋天的银杏古寺，或在瀑布彩虹前张开双臂的打卡照，印成贴纸正好。",
     "tagline": "保留原照片，把主体收成一枚像模切贴纸的复古小志徽章。",
     "look": "照片保持原样，设计部分把主体做成一枚紧凑完整的贴纸徽章：剪影一眼能认，比例略夸张，由简单几何形和平面色块组成，外面一圈粗厚、带一点手工误差的轮廓线。旁边可以有几颗星星、几条线、圆点或植物纹，但不成场景。颜色是少量专色，如奶油白、暖黄、粉红、珊瑚橙、复古蓝、植物绿、深棕黑，带丝网纹理、孔版颗粒、油墨瑕疵和轻微套色偏移。文字是一个短名字或词，用粗厚、像手工切出来的展示字体，可以压在主体上或绕着它排；四周留白。",
     "traits": ["模切贴纸", "复古小志", "粗轮廓", "专色印刷", "收藏徽章"],
