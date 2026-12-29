@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 328｜Retro Sticker Badge
+# XXD Panel 328｜Bold Type, Simple Art · Screenprint Overprint · Travel Sticker
 
 **Keeps your photo and turns the subject into one retro zine badge that looks like a die-cut sticker.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Dry ink sits on rough paper, with mottled gaps showing through the colour blocks and crooked, oversized letters. A simple landscape takes shape in three or four spot colours, all brought together as a retro travel sticker.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The white edge lifts the main image out"><br><strong>The white edge lifts the main image out</strong><br>In the dusk station image, a white die-cut edge runs around the main image, taking in the “NEXT STATION” lettering tilted across the arched roof and the hanging lamps that stick out. It separates the main image from the small English lettering and yellow stars outside it, sending your eye straight to the big type and platform instead of off to the corners.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="The blue sky becomes a blue stamp"><br><strong>The blue sky becomes a blue stamp</strong><br>In the image of the mushroom-shaped rock in the White Desert, the blue sky in the original photo is moved down and turned into the blue Japanese title “白い砂の記憶” (memory of white sand). The sky area is left as bare paper, with an orange sun against it; only this row of bold lettering carries blue. The sky becomes a blue stamp, keeping the warm and cool contrast of sand yellow and sky blue while leaving the unusual rock's outline clear.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Limit the whole image to a few spot colours for screenprint overprint. Let the paper itself serve as the background, and leave mottled gaps along the edges of the colour blocks and lettering. The same trick works on a woodcut-style ramen image: print the bowl and noodles in red, yellow, and brown, leave the broth as bare paper, and even the most complex mix of elements can come together as one seal.
+
+Copy this line:
+
+> Reduce the subject to a compact retro emblem, use a limited number of spot colours for screenprint overprint across the whole image, use fibrous off-white paper as the background, and give the colour blocks and bold hand-lettered type the same mottled, imperfect ink texture.
+
+**When to use it:** A sticker is just right for an old railway station you've visited, an old temple surrounded by autumn ginkgo trees, or a holiday snap with your arms spread wide in front of a waterfall rainbow.
+
+**Formerly:** Retro Sticker Badge<br>**Keywords:** Die-cut sticker · Retro zine · Thick outline · Spot-colour print · Collectible badge
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 328 prompt.
 
-- **What it looks like:** The photo stays as it is. The design turns the subject into a compact, complete sticker badge: an instantly recognisable silhouette with slightly exaggerated proportions, built from simple geometric shapes and flat colour, wrapped in a thick outline with a little handmade error. A few stars, lines, dots or plant motifs may sit around it, never a scene. A small set of spot colours is used, such as cream, warm yellow, pink, coral orange, retro blue, plant green and deep brown-black, with screenprint texture, risograph grain, ink flaws and slight misregistration. Text is a short name or word in a bold display type that looks hand-cut and may overlap the subject or curve around it; whitespace surrounds the badge.
-- **Keywords:** Die-cut sticker · Retro zine · Thick outline · Spot-colour print · Collectible badge
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

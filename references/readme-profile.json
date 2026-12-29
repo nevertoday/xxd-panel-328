@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 328｜Retro Sticker Badge: keeps the photo and turns its subject into one compact retro die-cut sticker badge with a story — a strongly recognisable, slightly exaggerated silhouette built from simple geometric shapes and flat colour, outlined with a thick, slightly hand-made contour, plus a few stars, lines, dots or plant motifs. Limited spot colours such as cream, warm yellow, pink, coral orange, retro blue, plant green and deep brown-black, with screenprint texture, risograph grain, ink flaws and slight misregistration; a short name or word in a bold, hand-cut display type that may overlap or wrap around the subject, set in wide whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-328 or asks for a retro zine sticker, die-cut badge or naive collectible emblem from a photo.",
+  "skill_description": "XXD Panel 328｜Bold Type, Simple Art · Screenprint Overprint · Travel Sticker: keeps the photo and turns its subject into one compact retro die-cut sticker badge with a story — a strongly recognisable, slightly exaggerated silhouette built from simple geometric shapes and flat colour, outlined with a thick, slightly hand-made contour, plus a few stars, lines, dots or plant motifs. Limited spot colours such as cream, warm yellow, pink, coral orange, retro blue, plant green and deep brown-black, with screenprint texture, risograph grain, ink flaws and slight misregistration; a short name or word in a bold, hand-cut display type that may overlap or wrap around the subject, set in wide whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-328 or asks for a retro zine sticker, die-cut badge or naive collectible emblem from a photo.",
   "short_description": "粗字简画·专色丝网印刷·旅行贴纸：把照片主体收成一枚粗轮廓、专色印刷、文字可环绕的复古模切贴纸徽章",
   "zh-CN": {
     "name": "粗字简画·专色丝网印刷·旅行贴纸",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Retro Sticker Badge",
+    "name": "Bold Type, Simple Art · Screenprint Overprint · Travel Sticker",
+    "old_name": "Retro Sticker Badge",
+    "open": "Dry ink sits on rough paper, with mottled gaps showing through the colour blocks and crooked, oversized letters. A simple landscape takes shape in three or four spot colours, all brought together as a retro travel sticker.",
+    "points": [
+      {
+        "title": "The white edge lifts the main image out",
+        "text": "In the dusk station image, a white die-cut edge runs around the main image, taking in the “NEXT STATION” lettering tilted across the arched roof and the hanging lamps that stick out. It separates the main image from the small English lettering and yellow stars outside it, sending your eye straight to the big type and platform instead of off to the corners.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "The blue sky becomes a blue stamp",
+        "text": "In the image of the mushroom-shaped rock in the White Desert, the blue sky in the original photo is moved down and turned into the blue Japanese title “白い砂の記憶” (memory of white sand). The sky area is left as bare paper, with an orange sun against it; only this row of bold lettering carries blue. The sky becomes a blue stamp, keeping the warm and cool contrast of sand yellow and sky blue while leaving the unusual rock's outline clear.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "Limit the whole image to a few spot colours for screenprint overprint. Let the paper itself serve as the background, and leave mottled gaps along the edges of the colour blocks and lettering. The same trick works on a woodcut-style ramen image: print the bowl and noodles in red, yellow, and brown, leave the broth as bare paper, and even the most complex mix of elements can come together as one seal.",
+    "trick_prompt": "Reduce the subject to a compact retro emblem, use a limited number of spot colours for screenprint overprint across the whole image, use fibrous off-white paper as the background, and give the colour blocks and bold hand-lettered type the same mottled, imperfect ink texture.",
+    "when": "A sticker is just right for an old railway station you've visited, an old temple surrounded by autumn ginkgo trees, or a holiday snap with your arms spread wide in front of a waterfall rainbow.",
     "tagline": "Keeps your photo and turns the subject into one retro zine badge that looks like a die-cut sticker.",
     "look": "The photo stays as it is. The design turns the subject into a compact, complete sticker badge: an instantly recognisable silhouette with slightly exaggerated proportions, built from simple geometric shapes and flat colour, wrapped in a thick outline with a little handmade error. A few stars, lines, dots or plant motifs may sit around it, never a scene. A small set of spot colours is used, such as cream, warm yellow, pink, coral orange, retro blue, plant green and deep brown-black, with screenprint texture, risograph grain, ink flaws and slight misregistration. Text is a short name or word in a bold display type that looks hand-cut and may overlap the subject or curve around it; whitespace surrounds the badge.",
     "traits": ["Die-cut sticker", "Retro zine", "Thick outline", "Spot-colour print", "Collectible badge"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "レトロステッカーバッジ",
-    "tagline": "写真はそのままに、主役をダイカットステッカーのようなレトロな ZINE 風バッジにします。",
+    "name": "太字と風景・シルクスクリーンの重ね刷り・旅のステッカー",
+    "old_name": "レトロステッカーバッジ",
+    "open": "ざらついた紙に、かすれたインク。色面にも、ゆがんだ太い文字にも、まだらなかすれが残っています。3、4種類の特色を重ねて、簡潔な線で風景を刷り、レトロな旅のステッカーにまとめています。",
+    "points": [
+      {
+        "title": "白ふちで主役をくっきり",
+        "text": "夕暮れの駅の絵では、白ふちが、アーチ屋根に斜めにかぶさる「NEXT STATION」と、外にはみ出した吊りランプに沿って一周しています。このふちが主役を外側の小さな英字や黄色い星から切り分けるので、目は大きな文字とホームへ向かい、隅へそれません。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "青空が青いスタンプに",
+        "text": "白い砂漠のきのこ岩の絵では、元の写真の青空が下へ移され、日本語のタイトル「白い砂の記憶」になっています。空だった部分は紙の色のままにして橙色の太陽を添え、青を使うのはこの太い文字だけです。砂の黄土色と青い文字がつくる暖色と寒色の対比が残り、奇岩の輪郭もくっきり見えます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "画面全体を少数の特色だけに絞ってシルクスクリーンで重ね刷りし、背景には紙の地色をそのまま使います。色面と文字の縁には、まだらなかすれを残します。ラーメンを木版画風に描くときも同じ方法が使えます。赤、黄、茶色で器と麺を刷り、スープは紙の白を残せば、要素が多くてもひとつのスタンプのようにまとまります。",
+    "trick_prompt": "主役をコンパクトでレトロなバッジにまとめる。画面全体は少数の特色を使ったシルクスクリーンの重ね刷りに限定し、背景には繊維の見える生成り色の紙を使う。色面と太い手描き文字には、インクのまだらなかすれと白抜けを共通して残す。",
+    "when": "訪れた古い駅、秋のイチョウがある古寺、滝と虹を前に両腕を広げた記念写真。ステッカーにするのにぴったりです。",
+    "tagline": "元の写真はそのままに、主役をダイカットステッカーのようなレトロなZINEバッジにまとめます。",
     "look": "写真はそのまま残し、デザイン側は主役をコンパクトでまとまったステッカーバッジにします。シルエットはひと目でわかり、比率は少し誇張され、シンプルな幾何学形と平らな色面でできていて、外側を手仕事らしいずれのある太い輪郭線が囲みます。周りに星、線、ドット、植物模様を少し添えても、場面にはしません。色は少数の特色で、クリーム、暖かい黄、ピンク、コーラルオレンジ、レトロな青、植物の緑、こげ茶がかった黒などに、シルクスクリーンの質感、リソグラフの粒子、インクの傷、わずかな版ずれがあります。文字は短い名前や一語で、手で切り出したような太いディスプレイ書体を使い、主役に重ねたり周りに沿わせたりします。周りには余白をとります。",
-    "traits": ["ダイカットステッカー", "レトロな ZINE", "太い輪郭", "特色印刷", "コレクションのバッジ"],
+    "traits": ["ダイカットステッカー", "レトロなZINE", "太い輪郭", "特色印刷", "コレクションバッジ"],
     "good": [
       "シルエットがはっきりして個性のある主役：コーギー、古いバス、キャンプのテント、オウム",
       "旅や冒険にまつわる写真：登山者、浜辺のサーフボード、道を走るキャンピングカー",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "레트로 스티커 배지",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 모양대로 오린 스티커 같은 레트로 진(zine) 배지로 만듭니다.",
+    "name": "굵은 글자와 간결한 그림 · 별색 오버프린트 · 여행 스티커",
+    "old_name": "레트로 스티커 배지",
+    "open": "거친 종이에 마른 잉크가 찍혀 있고, 색면과 비뚤고 큼직한 글자에는 얼룩덜룩하게 잉크가 빠진 자국이 남아 있어요. 서너 가지 별색으로 간결한 풍경을 찍어내 복고풍 여행 스티커 한 장으로 완성했어요.",
+    "points": [
+      {
+        "title": "흰 테두리가 그림을 도드라지게 해요",
+        "text": "황혼의 역 그림에서는 모양대로 오린 흰 테두리가 아치형 지붕 위에 비스듬히 얹힌 'NEXT STATION' 글자와 튀어나온 조명을 한 바퀴 둘러요. 이 테두리가 주 그림을 바깥쪽의 작은 영어 글씨와 노란 별로부터 분리해, 시선이 큰 글자와 승강장으로 곧장 향하고 모서리로 새지 않아요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "푸른 하늘이 파란 인장처럼 보여요",
+        "text": "하얀 사막의 버섯 바위 그림에서는 원본 사진의 푸른 하늘색을 아래쪽으로 옮겨 일본어 글자 '白い砂の記憶'(하얀 모래의 기억)에 담았어요. 하늘은 종이 바탕으로 남겨 주황색 태양과 어우러지고, 파란색은 굵은 글자에만 썼어요. 그래서 모래빛과 하늘색의 차갑고 따뜻한 대비가 살아 있고, 기묘한 바위의 윤곽도 또렷해요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "그림 전체에 적은 수의 별색만 정해 실크스크린 오버프린트를 하고, 배경은 종이 바탕을 그대로 써요. 색면과 글자 가장자리에 얼룩진 잉크 빈틈을 남겨요. 목판화풍으로 라면을 그릴 때도 잘 맞아요. 빨강, 노랑, 갈색으로 그릇과 면을 찍고 국물은 종이 바탕 그대로 남기면, 요소가 아무리 많아도 도장 하나처럼 정리돼요.",
+    "trick_prompt": "주인공을 작고 복고풍인 배지 형태로 단순화하고, 그림 전체에 적은 수의 별색 오버프린트만 사용, 배경은 섬유 결이 있는 미색 종이 바탕으로 처리, 색면과 굵고 손으로 쓴 큰 글자에 얼룩진 잉크 빈틈 질감을 함께 적용",
+    "when": "둘러본 오래된 기차역이나 가을빛 은행나무가 있는 오래된 절, 또는 폭포의 무지개 앞에서 두 팔을 벌린 인증 사진을 스티커로 만들면 딱 좋아요.",
+    "tagline": "원본 사진은 그대로 두고, 주인공을 다이컷 스티커처럼 보이는 복고풍 독립 출판물 배지 하나로 작게 담아요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 작고 완결된 스티커 배지로 만듭니다. 실루엣은 한눈에 알아볼 수 있고 비율은 살짝 과장되며, 단순한 기하 도형과 평면 색면으로 이루어지고, 바깥을 손작업다운 오차가 있는 두꺼운 윤곽선이 감쌉니다. 둘레에 별, 선, 점, 식물 무늬를 몇 개 둘 수 있지만 장면이 되지는 않습니다. 색은 적은 수의 별색으로 크림, 따뜻한 노랑, 분홍, 코랄 오렌지, 레트로 블루, 식물 초록, 짙은 갈색빛 검정 등을 쓰며, 실크스크린 질감, 리소 입자, 잉크 흠, 살짝 어긋난 판이 있습니다. 글자는 짧은 이름이나 단어로, 손으로 오려 낸 듯한 굵은 디스플레이 서체를 쓰고 주인공 위에 겹치거나 둘레를 따라 돌게 합니다. 배지 둘레는 비워 둡니다.",
-    "traits": ["다이컷 스티커", "레트로 진", "두꺼운 윤곽", "별색 인쇄", "소장용 배지"],
+    "traits": ["다이컷 스티커", "복고풍 독립 출판물", "굵은 윤곽선", "별색 인쇄", "수집용 배지"],
     "good": [
       "실루엣이 뚜렷하고 개성 있는 주인공: 코기, 옛날 버스, 캠핑 텐트, 앵무새",
       "여행과 모험에 관한 사진: 등산객, 해변의 서프보드, 길 위의 캠핑카",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "شارة ملصق قديمة الطراز",
-    "tagline": "يحتفظ بصورتك ويحوّل عنصرها إلى شارة بطابع المجلات المستقلة القديمة تشبه ملصقاً مقصوصاً على شكله.",
+    "name": "حروف عريضة ورسم بسيط · طباعة حريرية بألوان خاصة · ملصق سفر",
+    "old_name": "شارة ملصق قديمة الطراز",
+    "open": "على ورق خشن، يترك الحبر الجاف بقعاً بيضاء متقطعة بين المساحات اللونية والحروف الكبيرة الملتوية. تُطبع المناظر البسيطة بتراكب ثلاثة أو أربعة ألوان خاصة، لتصبح ملصق سفر بطابع قديم.",
+    "points": [
+      {
+        "title": "الحافة البيضاء تبرز المشهد",
+        "text": "في صورة محطة الغروب، يلتفّ حدّ أبيض مقصوص حول عبارة «NEXT STATION» الكبيرة المائلة فوق السقف المقوّس، وحول المصابيح المتدلية البارزة. يفصل هذا الحدّ المشهد عن الكلمات الإنجليزية الصغيرة والنجوم الصفراء خارجه، فتتجه العين مباشرة إلى الحروف الكبيرة والرصيف ولا تشتت الزوايا انتباهها.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "السماء الزرقاء صارت ختماً أزرق",
+        "text": "في صورة صخرة الفطر بالصحراء البيضاء، استُخدم أزرق السماء في الصورة الأصلية لتلوين عبارة «白い砂の記憶» (ذكرى الرمال البيضاء) في الأسفل. بقيت السماء بلون الورق، مع شمس برتقالية؛ وهذا الصف وحده من الحروف العريضة يحمل اللون الأزرق. هكذا بقي التباين بين أصفر الرمال وأزرق السماء، وظلّ شكل الصخور واضحاً.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "استخدم عدداً قليلاً من ألوان الطباعة الخاصة في العمل كله، واطبعها بالشاشة الحريرية. اجعل لون الورق نفسه هو الخلفية، واترك بقعاً بيضاء متقطعة عند حواف المساحات اللونية والحروف. وينجح الأسلوب نفسه مع رسم رامن بطابع الحفر على الخشب: اطبع الوعاء والمعكرونة بالأحمر والأصفر والبني، واترك المرق بلون الورق، فتجتمع حتى العناصر الكثيرة في ختم واحد.",
+    "trick_prompt": "اختزل العنصر الرئيسي في شارة قديمة صغيرة ومتماسكة، واستخدم عدداً قليلاً من ألوان الطباعة الخاصة المتراكبة في العمل كله، واجعل الخلفية ورقاً عاجياً ذا ألياف، مع فراغات بيضاء متقطعة من أثر الحبر نفسه في المساحات اللونية والحروف اليدوية العريضة.",
+    "when": "تصلح كملصق لمحطة قطار قديمة زرتها، أو لمعبد قديم بين أشجار الجنكة في الخريف، أو لصورة تذكارية لك وذراعاك مفتوحتان أمام قوس قزح عند شلال.",
+    "tagline": "يُبقي الصورة الأصلية ويحوّل العنصر الرئيسي إلى شارة بطابع المجلات المستقلة القديمة، تشبه ملصقاً قُصّ بقالب.",
     "look": "تبقى الصورة كما هي، ويحوّل التصميم العنصر إلى شارة ملصق متماسكة مكتملة: صورة ظلية تُعرف فوراً بنِسب مبالغ فيها قليلاً، مبنية من أشكال هندسية بسيطة ومساحات لونية مسطحة، ويحيط بها خط خارجي سميك فيه أخطاء يدوية خفيفة. قد تحيط بها بضع نجوم أو خطوط أو نقاط أو زخارف نباتية، من دون أن تصير مشهداً. تُستعمل مجموعة صغيرة من الألوان الخاصة، مثل الكريمي والأصفر الدافئ والوردي والبرتقالي المرجاني والأزرق القديم والأخضر النباتي والأسود المائل إلى البني، مع ملمس الشاشة الحريرية وحبيبات الريزوغراف وعيوب الحبر وانزياح طفيف. النص اسم قصير أو كلمة بخط عرض عريض يبدو مقصوصاً باليد، وقد يتراكب على العنصر أو يلتف حوله؛ ويحيط بالشارة فراغ.",
-    "traits": ["ملصق مقصوص", "مجلة مستقلة قديمة", "خط خارجي سميك", "طباعة بألوان خاصة", "شارة للاقتناء"],
+    "traits": ["ملصق مقصوص بقالب", "مجلة مستقلة بطابع قديم", "حدود سميكة", "طباعة بألوان خاصة", "شارة قابلة للاقتناء"],
     "good": [
       "عناصر ذات صورة ظلية جريئة وشخصية: كلب كورغي، حافلة قديمة، خيمة تخييم، ببغاء",
       "صور عن السفر والمغامرة: متسلق جبال، لوح ركوب أمواج على الشاطئ، عربة تخييم على الطريق",
